@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body class="vh-100 d-flex justify-content-center align-items-center">
+    <div class="container py-5">
+        <div class="payment-card card">
+            <div class="card-header bg-white py-3">
+                <h4 class="mb-0 fw-semibold">Payment form example</h4>
+            </div>
+
+            <div class="card-body p-4">
+                <!-- Alert -->
+                <div class="alert alert-danger mb-4 none" id="mostrar" role="alert">
+                    Some fields are missing
+                </div>
+
+                <form id="form1">
+                    <div class="row g-3">
+                        <!-- Card Number -->
+                        <div class="col-md-6">
+                            <label class="form-label"><b>Card #</b></label>
+                            <input type="number" class="form-control" placeholder="XXXXXXXXXXXXXXXX" required>
+                        </div>
+
+                        <!-- CVC -->
+                        <div class="col-md-3">
+                            <label class="form-label"><b>CVC #</b></label>
+                            <input type="number" class="form-control" placeholder="0000" required>
+                        </div>
+
+                        <!-- Amount -->
+                        <div class="col-md-3">
+                            <label class="form-label"><b>Amount</b></label>
+                            <div class="input-group">
+                                <span class="input-group-text">$</span>
+                                <input type="number" class="form-control" placeholder="Amount" required>
+                            </div>
+                        </div>
+
+                        <!-- First Name -->
+                        <div class="col-md-6">
+                            <label class="form-label"><b>First Name</b></label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <!-- Last Name -->
+                        <div class="col-md-6">
+                            <label class="form-label"><b>Last Name</b></label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <!-- City -->
+                        <div class="col-md-6">
+                            <label class="form-label"><b>City</b></label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <!-- State -->
+                        <div class="col-md-3">
+                            <label class="form-label"><b>State</b></label>
+                            <select class="form-select" required>
+                                <option value="">Pick a state</option>
+                                <option value="california">California</option>
+                                <option value="new-york">New York</option>
+                                <option value="texas">Texas</option>
+                                <!-- Agrega más según necesites -->
+                            </select>
+                        </div>
+
+                        <!-- Postal Code -->
+                        <div class="col-md-3">
+                            <label class="form-label"><b>Postal Code</b></label>
+                            <input type="number" class="form-control" required>
+                        </div>
+
+                        <!-- Payment Methods -->
+                        <div class="col-12 col-md-6 mt-3">
+                            <label class="form-label"><b>We accept:</b></label>
+                            <div
+                                class="w-100 w-md-75 bg-secondary p-3 rounded d-flex gap-2 flex-wrap flex-row justify-content-between">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"
+                                        required>
+                                    <label class="form-check-label" for="radioDefault1">
+                                        <i class="fa-brands fa-cc-mastercard fa-xl" style="color: #FFF;"></i>
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"
+                                        required>
+                                    <label class="form-check-label" for="radioDefault1">
+                                        <i class="fa-brands fa-cc-visa fa-xl" style="color: #FFF;"></i>
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"
+                                        required>
+                                    <label class="form-check-label" for="radioDefault1">
+                                        <i class="fa-brands fa-cc-diners-club fa-xl" style="color: #FFF;"></i>
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"
+                                        required>
+                                    <label class="form-check-label" for="radioDefault1">
+                                        <i class="fa-brands fa-cc-visa fa-xl" style="color: #FFF;"></i>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="col-12 col-md-6 mt-3">
+                            <label class="form-label"><b>Message</b></label>
+                            <textarea class="form-control" rows="3"></textarea>
+                            <p class="">Add any notes here</p>
+                        </div>
+                    </div>
+
+            </div>
+
+            <!-- Footer Buttons -->
+            <div class="card-footer bg-white d-flex justify-content-end gap-2 p-4">
+                <button type="button" class="btn btn-secondary px-4">Cancel</button>
+                <button type="submit" class="btn btn-primary px-5">Send</button>
+            </div>
+            </form>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
