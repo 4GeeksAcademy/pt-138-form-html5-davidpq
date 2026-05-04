@@ -29,13 +29,13 @@
                         <!-- Card Number -->
                         <div class="col-md-5">
                             <label class="form-label" for="card-number"><b>Card</b></label>
-                            <input type="text" class="form-control" placeholder="XXXXXXXXXXXXXXXX" pattern="^\d{16}$" id="card-number" required>
+                            <input type="text" class="form-control" placeholder="XXXXXXXXXXXXXXXX" pattern="^\d{16}$" minlength="16" maxlength="16" id="card-number" required>
                         </div>
 
                         <!-- CVC -->
                         <div class="col-md-3 col-sm-6">
                             <label class="form-label" for="cvv"><b>CVC</b></label>
-                            <input type="number" class="form-control" placeholder="000" pattern="^\d{3}$" id="cvv" required>
+                            <input type="text" class="form-control" placeholder="000" pattern="^\d{3}$" minlength="3" maxlength="3" id="cvv" required>
                         </div>
 
                         <!-- Amount -->
@@ -79,7 +79,7 @@
                         <!-- Postal Code -->
                         <div class="col-md-3 col-sm-6">
                             <label class="form-label" for="postal-code"><b>Postal Code</b></label>
-                            <input type="number" class="form-control" pattern="^\d{5}$" id="postal-code" required>
+                            <input type="text" class="form-control" pattern="^\d{5}$" minlength="5" maxlength="5" id="postal-code" required>
                         </div>
 
                         <!-- Payment Methods -->
