@@ -11,7 +11,7 @@
 
 </head>
 
-<body class="vh-100 d-flex justify-content-center align-items-center">
+<body class="min-vh-100 d-flex justify-content-center align-items-center">
     <div class="container py-5">
         <div class="payment-card card">
             <div class="card-header bg-white py-3">
@@ -20,67 +20,66 @@
 
             <div class="card-body p-4">
                 <!-- Alert -->
-                <div class="alert alert-danger mb-4 none" id="mostrar" role="alert">
+                <div class="alert alert-danger mb-4" id="mostrar" role="alert">
                     Some fields are missing
                 </div>
 
                 <form id="form1">
                     <div class="row g-3">
                         <!-- Card Number -->
-                        <div class="col-md-6">
-                            <label class="form-label"><b>Card #</b></label>
-                            <input type="number" class="form-control" placeholder="XXXXXXXXXXXXXXXX" required>
+                        <div class="col-md-5">
+                            <label class="form-label" for="card-number"><b>Card</b></label>
+                            <input type="text" class="form-control" placeholder="XXXXXXXXXXXXXXXX" pattern="^\d{16}$" id="card-number" required>
                         </div>
 
                         <!-- CVC -->
-                        <div class="col-md-3">
-                            <label class="form-label"><b>CVC #</b></label>
-                            <input type="number" class="form-control" placeholder="0000" required>
+                        <div class="col-md-3 col-sm-6">
+                            <label class="form-label" for="cvv"><b>CVC</b></label>
+                            <input type="number" class="form-control" placeholder="000" pattern="^\d{3}$" id="cvv" required>
                         </div>
 
                         <!-- Amount -->
-                        <div class="col-md-3">
-                            <label class="form-label"><b>Amount</b></label>
+                        <div class="col-md-4 col-sm-6">
+                            <label class="form-label" for="amount"><b>Amount</b></label>
                             <div class="input-group">
                                 <span class="input-group-text">$</span>
-                                <input type="number" class="form-control" placeholder="Amount" required>
+                                <input type="number" class="form-control" placeholder="Amount" id="amount" required>
                             </div>
                         </div>
 
                         <!-- First Name -->
-                        <div class="col-md-6">
-                            <label class="form-label"><b>First Name</b></label>
-                            <input type="text" class="form-control" required>
+                        <div class="col-sm-6">
+                            <label class="form-label" for="fname"><b>First Name</b></label>
+                            <input type="text" class="form-control" id="fname" required>
                         </div>
 
                         <!-- Last Name -->
-                        <div class="col-md-6">
-                            <label class="form-label"><b>Last Name</b></label>
-                            <input type="text" class="form-control" required>
+                        <div class="col-sm-6">
+                            <label class="form-label" for="lname"><b>Last Name</b></label>
+                            <input type="text" class="form-control" id="lname" required>
                         </div>
 
                         <!-- City -->
                         <div class="col-md-6">
-                            <label class="form-label"><b>City</b></label>
-                            <input type="text" class="form-control" required>
+                            <label class="form-label" for="city"><b>City</b></label>
+                            <input type="text" class="form-control" id="city" required>
                         </div>
 
                         <!-- State -->
-                        <div class="col-md-3">
-                            <label class="form-label"><b>State</b></label>
-                            <select class="form-select" required>
+                        <div class="col-md-3 col-sm-6">
+                            <label class="form-label" for="state"><b>State</b></label>
+                            <select class="form-select" id="state" required>
                                 <option value="">Pick a state</option>
-                                <option value="california">California</option>
-                                <option value="new-york">New York</option>
-                                <option value="texas">Texas</option>
-                                <!-- Agrega más según necesites -->
+                                <option value="España">España</option>
+                                <option value="Argentina">Argentina</option>
+                                <option value="Chile">Chile</option>
                             </select>
                         </div>
 
                         <!-- Postal Code -->
-                        <div class="col-md-3">
-                            <label class="form-label"><b>Postal Code</b></label>
-                            <input type="number" class="form-control" required>
+                        <div class="col-md-3 col-sm-6">
+                            <label class="form-label" for="postal-code"><b>Postal Code</b></label>
+                            <input type="number" class="form-control" pattern="^\d{5}$" id="postal-code" required>
                         </div>
 
                         <!-- Payment Methods -->
@@ -113,7 +112,7 @@
                                     <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1"
                                         required>
                                     <label class="form-check-label" for="radioDefault1">
-                                        <i class="fa-brands fa-cc-visa fa-xl" style="color: #FFF;"></i>
+                                        <i class="fa-brands fa-cc-amex fa-xl" style="color: #FFF;"></i>
                                     </label>
                                 </div>
                             </div>
@@ -121,17 +120,17 @@
 
                         <!-- Message -->
                         <div class="col-12 col-md-6 mt-3">
-                            <label class="form-label"><b>Message</b></label>
-                            <textarea class="form-control" rows="3"></textarea>
+                            <label class="form-label" for="message"><b>Message</b></label>
+                            <textarea class="form-control" rows="3" id="message"></textarea>
                             <p class="">Add any notes here</p>
                         </div>
                     </div>
 
             </div>
 
-            <!-- Footer Buttons -->
+            <!-- Send/Cancel Buttons -->
             <div class="card-footer bg-white d-flex justify-content-end gap-2 p-4">
-                <button type="button" class="btn btn-secondary px-4">Cancel</button>
+                <button type="reset" class="btn btn-secondary px-4">Cancel</button>
                 <button type="submit" class="btn btn-primary px-5">Send</button>
             </div>
             </form>
@@ -140,7 +139,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <script src="script.js"></script>
 </body>
 
 </html>
